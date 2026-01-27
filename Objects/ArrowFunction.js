@@ -8,7 +8,7 @@ const user = {
 }
 user.welcomemMessage()
 
-
+//in arrow function there is no need to give arrow name
 //Arrow function
 const chai = () => {
     let username = "Apurv"
