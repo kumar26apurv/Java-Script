@@ -16,11 +16,15 @@ const chai = () => {
 }
 chai()
 
-//basic arrow function example
+//basic arrow function example: Explicit return
 const sum = (num1, num2) => {
     return num1+num2
 }
-console.log(sum(52,66))
+console.log(sum(52, 66))
+
+// implicit return: uses of small braces in arrow function
+const sum2 = (num1, num2) => num1 + num2;
+console.log(sum2(32, 23));
 
 //importantpoint:
 // if we wrap arrowfunction with curly {} braces then we have to write return otherwiseif we write it directly or use small () bracekts instead of it then there is no need to write return
