@@ -1,3 +1,4 @@
+// JS is a single threaded and everything works in a process
 const myArr = [0, 1, 2, 3, 4];
 
 // //shallow copy: store at same references
